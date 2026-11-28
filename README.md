@@ -35,12 +35,7 @@ Having worn every hat in the software delivery lifecycle — from individual con
 
 *Curiosity is my operating system — the fastest way to separate AI hype from enterprise value is to build with it every day.*
 
-```mermaid
-flowchart LR
-    Explore["1. Explore Frontiers\nClaude • ChatGPT • Gemini • Temporal"] --> Prototype["2. Prototype Daily Tools\nLinux • Docker • Agents • Workflows"]
-    Prototype --> Govern["3. Wrap in Guardrails\nHuman Review • Zero-PII • Audit Trails"]
-    Govern --> Scale["4. Scale Across Teams\nPlaybooks • Coaching • Velocity"]
-```
+
 
 - **Multi-Model & Workflow Daily Practitioner:** Hands-on experimentation across **Claude & Claude Code**, **ChatGPT / OpenAI**, **Google Gemini & Vertex AI ADK**, **Amazon Bedrock AgentCore**, and **GitHub Copilot** — paired with **Temporal** for durable, fault-tolerant workflow orchestration and **Docker on Linux** as my daily runtime environment.
 - **Governed Enterprise AI Enablement:** Championed AI-assisted **Technology Lifecycle Management (TLM)** workflows — decommission readiness validation, ServiceNow CMDB/APM ownership compliance analysis, and change/request intelligence — paired with mandatory human sign-off and full auditability.
