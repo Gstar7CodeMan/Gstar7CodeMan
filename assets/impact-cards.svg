@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 165" width="100%" height="auto" role="img" aria-label="Curiosity, Innovation, Client &amp; Engineering Leadership Impact">
   <defs>
     <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#090E1A"/>
+      <stop offset="0%" stop-color="#0A1628"/>
+      <stop offset="100%" stop-color="#050B16"/>
     </linearGradient>
   </defs>
 
   <!-- Card 1 -->
   <g transform="translate(0, 6)">
-    <rect width="286" height="152" rx="12" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
-    <rect x="20" y="20" width="42" height="4" rx="2" fill="#34D399"/>
+    <rect width="286" height="152" rx="12" fill="url(#cardBg)" stroke="#1E3A5F" stroke-width="1.5"/>
+    <rect x="20" y="20" width="42" height="4" rx="2" fill="#00E676"/>
     <text x="20" y="64" fill="#F8FAFC" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="29" font-weight="800">Curiosity Lab</text>
     <text x="20" y="92" fill="#94A3B8" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="13" font-weight="600">DAILY AI INNOVATION</text>
     <text x="20" y="116" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12.5">Prototyping tools daily with</text>
@@ -18,8 +18,8 @@
 
   <!-- Card 2 -->
   <g transform="translate(304, 6)">
-    <rect width="286" height="152" rx="12" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
-    <rect x="20" y="20" width="42" height="4" rx="2" fill="#818CF8"/>
+    <rect width="286" height="152" rx="12" fill="url(#cardBg)" stroke="#1E3A5F" stroke-width="1.5"/>
+    <rect x="20" y="20" width="42" height="4" rx="2" fill="#38BDF8"/>
     <text x="20" y="64" fill="#F8FAFC" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="29" font-weight="800">Client Trust</text>
     <text x="20" y="92" fill="#94A3B8" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="13" font-weight="600">STRATEGIC PARTNERSHIPS</text>
     <text x="20" y="116" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12.5">Untangling complex risk into</text>
@@ -28,18 +28,18 @@
 
   <!-- Card 3 -->
   <g transform="translate(608, 6)">
-    <rect width="286" height="152" rx="12" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
-    <rect x="20" y="20" width="42" height="4" rx="2" fill="#38BDF8"/>
+    <rect width="286" height="152" rx="12" fill="url(#cardBg)" stroke="#1E3A5F" stroke-width="1.5"/>
+    <rect x="20" y="20" width="42" height="4" rx="2" fill="#F8FAFC"/>
     <text x="20" y="64" fill="#F8FAFC" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="29" font-weight="800">Global Delivery</text>
     <text x="20" y="92" fill="#94A3B8" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="13" font-weight="600">EMPATHETIC LEADERSHIP</text>
-    <text x="20" y="116" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12.5">Mentoring continuous learning</text>
-    <text x="20" y="134" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12.5">across every hat in the SDLC</text>
+    <text x="20" y="116" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12.5">Distributed teams, hiring,</text>
+    <text x="20" y="134" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12.5">coaching &amp; succession planning</text>
   </g>
 
   <!-- Card 4 -->
   <g transform="translate(912, 6)">
-    <rect width="288" height="152" rx="12" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
-    <rect x="20" y="20" width="42" height="4" rx="2" fill="#F59E0B"/>
+    <rect width="288" height="152" rx="12" fill="url(#cardBg)" stroke="#1E3A5F" stroke-width="1.5"/>
+    <rect x="20" y="20" width="42" height="4" rx="2" fill="#00E676"/>
     <text x="20" y="64" fill="#F8FAFC" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="29" font-weight="800">Modernization</text>
     <text x="20" y="92" fill="#94A3B8" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="13" font-weight="600">MEASURABLE OUTCOMES</text>
     <text x="20" y="116" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12.5">TLM/EOL posture, ~60% faster</text>

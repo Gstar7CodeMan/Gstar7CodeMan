@@ -1,13 +1,13 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Gstar7 — Senior Engineering Manager | Client & Technology Leader & Daily AI Innovator" width="100%" />
+  <img src="./assets/banner.svg" alt="G-Northstar — Senior Engineering Manager | Client & Technology Leader & Daily AI Innovator" width="100%" />
 
   <br />
 
-  [![Role](https://img.shields.io/badge/Senior%20Engineering%20Manager-0EA5E9?style=flat-square)](https://github.com/Gstar7CodeMan)
-  [![Leadership](https://img.shields.io/badge/Client%20%26%20Tech%20Leadership-6366F1?style=flat-square)](https://github.com/Gstar7CodeMan)
-  [![Anthropic](https://img.shields.io/badge/Claude%20Certified%20Architect-D97757?style=flat-square&logo=anthropic&logoColor=white)](https://github.com/Gstar7CodeMan)
-  [![OpenAI](https://img.shields.io/badge/ChatGPT%20Solutions%20Practitioner-10A37F?style=flat-square&logo=openai&logoColor=white)](https://github.com/Gstar7CodeMan)
-  [![SAFe RTE](https://img.shields.io/badge/SAFe%20RTE%20%7C%20POPM-F59E0B?style=flat-square)](https://github.com/Gstar7CodeMan)
+  [![Role](https://img.shields.io/badge/Senior%20Engineering%20Manager-0284C7?style=flat-square)](https://github.com/Gstar7CodeMan)
+  [![Leadership](https://img.shields.io/badge/Client%20%26%20Tech%20Leadership-0F172A?style=flat-square)](https://github.com/Gstar7CodeMan)
+  [![Anthropic](https://img.shields.io/badge/Claude%20Certified%20Architect-00C853?style=flat-square&logo=anthropic&logoColor=white)](https://github.com/Gstar7CodeMan)
+  [![OpenAI](https://img.shields.io/badge/ChatGPT%20Solutions%20Practitioner-0EA5E9?style=flat-square&logo=openai&logoColor=white)](https://github.com/Gstar7CodeMan)
+  [![SAFe RTE](https://img.shields.io/badge/SAFe%20RTE%20%7C%20POPM-10B981?style=flat-square)](https://github.com/Gstar7CodeMan)
 </div>
 
 ---
