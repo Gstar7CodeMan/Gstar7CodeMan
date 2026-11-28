@@ -1,52 +1,62 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Ganesh Raja — Senior Engineering Manager | Polyglot Architect & Daily AI Tool Builder" width="100%" />
+  <img src="./assets/banner.svg" alt="Ganesh Raja — Senior Engineering Manager | Technology & Client Delivery Leader" width="100%" />
 
   <br />
 
   [![Role](https://img.shields.io/badge/Role-Senior%20Engineering%20Manager-0EA5E9?style=for-the-badge)](https://github.com/Gstar7CodeMan)
-  [![Experience](https://img.shields.io/badge/Experience-14%2B%20Years-6366F1?style=for-the-badge)](https://github.com/Gstar7CodeMan)
+  [![Leadership](https://img.shields.io/badge/Focus-Tech%20%26%20Client%20Leadership-6366F1?style=for-the-badge)](https://github.com/Gstar7CodeMan)
   [![Anthropic Certified](https://img.shields.io/badge/Anthropic-Claude%20Certified%20Architect%20(CCA--F)-D97757?style=for-the-badge)](https://github.com/Gstar7CodeMan)
-  [![AI Builder](https://img.shields.io/badge/Daily%20Builder-Claude%20Code%20%7C%20Gemini%20ADK-10B981?style=for-the-badge)](https://github.com/Gstar7CodeMan)
+  [![AI Builder](https://img.shields.io/badge/Daily%20Builder-Claude%20%7C%20Gemini%20ADK-10B981?style=for-the-badge)](https://github.com/Gstar7CodeMan)
   [![SAFe RTE](https://img.shields.io/badge/Scaled%20Agile-SAFe%20RTE%20%7C%20POPM-F59E0B?style=for-the-badge)](https://github.com/Gstar7CodeMan)
 </div>
 
 ---
 
-### Executive Summary
+### Executive Profile
 
-I am a **Senior Engineering Manager**, **Polyglot Systems Architect**, and **avid AI tool-builder** with **14+ years** of experience modernizing mission-critical **Healthcare Payer** platforms.
+I am a **Senior Engineering Manager and Technology Leader** with **14+ years** of experience leading large-scale **Healthcare Payer** modernization, technology governance, and AI-enabled delivery programs.
 
-Having progressed across large-scale enterprise programs from **individual contributor and migration architect** to **Senior Engineering Manager**, I bridge **executive program leadership** with **daily, hands-on AI innovation**:
+Having grown from **hands-on engineer and solution architect** into **senior engineering, program, and client-facing leadership**, I partner with business executives, product leaders, and distributed engineering teams to turn complex technology roadmaps into measurable business outcomes:
 
-- **Global Engineering Leadership:** Leading globally distributed, multi-region engineering teams across **Canada, the United States, and India** — owning workforce strategy, multi-team P&L/forecasting, SOW/SLA governance, and executive steering forums.
-- **Daily AI Builder & Engineering Innovator:** Using **Anthropic Claude & Claude Code**, **Google Gemini / Vertex AI ADK**, **Amazon Bedrock AgentCore**, and **GitHub Copilot** every day to design practical developer tools, internal accelerators, and agentic engineering workflows that eliminate manual bottlenecks.
-- **Enterprise Modernization & TLM Governance:** Directing End-of-Life (EOL) remediation, vulnerability risk reduction, CMDB/APM compliance, and cloud-native modernization treated as an enterprise risk program.
-- **Responsible AI in Regulated Environments:** Designing human-in-the-loop, auditable Generative AI systems with deterministic guardrails, access control, and full auditability suitable for HIPAA-regulated enterprises.
+- **Engineering & People Leadership:** Leading multi-region engineering organizations across **Canada, the United States, and India** — owning hiring, coaching, performance management, succession planning, and cross-team capacity alignment.
+- **Client Relationship & Executive Governance:** Acting as a trusted senior partner in weekly, monthly, and executive steering forums — driving stakeholder alignment, escalation resolution, SOW/change-request scoping, SLA frameworks, and multi-team P&L/budget forecasting.
+- **Technology Strategy & Lifecycle Risk Governance:** Directing enterprise modernization, Technology Lifecycle Management (TLM), End-of-Life (EOL) remediation, vulnerability reduction, and audit readiness as a strategic business risk program.
+- **Daily AI Innovator & Hands-On Leader:** Staying close to emerging technology every day with **Anthropic Claude & Claude Code**, **Google Gemini / Vertex AI ADK**, **Amazon Bedrock AgentCore**, and **GitHub Copilot** — building practical tools, prototypes, and governed AI workflows that elevate team velocity.
 
 <div align="center">
-  <img src="./assets/impact-cards.svg" alt="Leadership & Engineering Impact Metrics" width="100%" />
+  <img src="./assets/impact-cards.svg" alt="Engineering, Client & Technology Leadership Impact" width="100%" />
 </div>
 
 ---
 
-### AI Implementation & Daily Innovation Lab
+### Leadership Pillars & Capabilities
 
-*What I actively build and champion across engineering workflows and enterprise platforms:*
-
-| Focus Area | AI & Automation Implementation Pattern | Daily Stack & Guardrails |
-| :--- | :--- | :--- |
-| **Agentic Ops & TLM Enablement** | Built AI-assisted governance workflows for **Decommission Readiness Validation**, **ServiceNow CMDB / APM Ownership Compliance Analysis**, and **Change / Request Knowledge Intelligence**. | `Claude` • `Claude Code` • `TypeScript` • Human-in-the-loop sign-off & audit logs |
-| **Multimodal & Agentic Apps** | Architected end-to-end agentic experiences with persistent **Memory Bank**, dynamic **A2UI** structured card rendering, real-time catalog tools, and generative media pipelines. | `Google Gemini` • `Vertex AI ADK` • `Python` • `Node.js` • `Firestore` |
-| **AI-Augmented SDLC & Tooling** | Daily tool-building with **Claude Code**, **Claude Code Action**, **Bedrock AgentCore**, and **GitHub Copilot** — automating architecture reviews, test scaffolding, and migration validators. | `Claude Code Action` • `GitHub Actions` • Structured Rapid Prototyping |
-| **Zero-PHI Data & Migration Accelerators** | Engineered **Claims & Enrollment Migration Engines** (~60% less manual validation; batch cycle cut from 6–10 days to <4 days) and **Synthetic Healthcare Data Generators** (250K+ records in hours, zero PHI). | `Python` • `.NET / C#` • `Java` • `SQL Server / Oracle / DB2` • `X12 EDI` |
+| Leadership Pillar | Scope & Accountability |
+| :--- | :--- |
+| **Client & Executive Stakeholder Management** | Executive steering forums, roadmap & dependency alignment, escalation ownership, strategic account growth, and translating complex technical risk into business decisions. |
+| **Commercial, Financial & SOW Governance** | Budget planning, billing-rate governance, effort & cost modeling, invoicing & accrual oversight, profitability management, SOW boundaries, and SLA benchmarking. |
+| **Workforce & Multi-Region Delivery** | Full talent lifecycle across onshore/nearshore/offshore teams (CA, US, IN), staffing mix optimization, leadership mentoring, and SAFe Agile Release Train execution. |
+| **Enterprise Risk, Security & Responsible AI** | Compliance & audit readiness, HIPAA data privacy posture, vulnerability remediation prioritization, and human-in-the-loop AI governance frameworks. |
 
 ---
 
-### Polyglot Tech Stack & Architecture Ecosystem
+### AI Innovation & Daily Tool-Building
+
+*A technology leader who still builds every day — turning repetitive operational friction into practical AI tools and accelerators:*
+
+- **Daily Claude & Agentic Workflows:** Active daily practitioner with **Claude**, **Claude Code**, **Claude Code Action**, **Google Gemini / Vertex AI ADK**, and **Amazon Bedrock AgentCore** for rapid prototyping, code/architecture evaluation, and workflow automation.
+- **Governed Enterprise AI Enablement:** Championed AI-assisted Technology Lifecycle Management (TLM) workflows — **decommission readiness validation**, **ServiceNow CMDB / APM ownership analysis**, and **change/request intelligence** — paired with mandatory human sign-off and audit trails.
+- **Delivery & Quality Accelerators:** Directed the creation of automated **Claims & Enrollment Migration** accelerators (cutting manual rule checks by **~60%** and batch turnaround from **6–10 days to <4 days**) and **Zero-PHI Synthetic Data** pipelines (**250K+ test records in hours**).
+
+---
+
+### Technology & Architecture Ecosystem
+
+*Technical depth across modern and legacy enterprise stacks enabling credible leadership across engineering, architecture, and client conversations:*
 
 <table>
   <tr>
-    <td width="26%"><strong>Core Languages &amp; Runtimes</strong></td>
+    <td width="26%"><strong>Core Application Stack</strong></td>
     <td>
       <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -108,28 +118,22 @@ Having progressed across large-scale enterprise programs from **individual contr
 
 ---
 
-### Featured Repositories & Reference Architectures
+### Featured Project
 
-| Repository | Stack | Architectural Focus |
+| Repository | Stack | Highlights |
 | :--- | :--- | :--- |
-| **[`buildwithgemini-ssgt-company-marketplace`](https://github.com/Gstar7CodeMan/buildwithgemini-ssgt-company-marketplace)** | `Python` • `Node.js` • `Gemini` • `Vertex AI ADK` • `Firestore` | Multimodal AI shopping advisor with Vertex AI Memory Bank persistence, dynamic A2UI v0.8 card rendering, Firestore catalog tools, and generative media pipelines. |
-| **[`enterprise-tlm-governance-blueprint`](https://github.com/Gstar7CodeMan/enterprise-tlm-governance-blueprint)** | `TypeScript` • `Node.js` • `Vitest` | Reference engine & governance playbook for **Technology Lifecycle Management (TLM)** — EOL risk scoring, CMDB/APM ownership compliance, decommission readiness gates, and auditable AI advisory trails. |
-| **[`polyglot-enterprise-starter`](https://github.com/Gstar7CodeMan/polyglot-enterprise-starter)** | `TypeScript/Node` • `Python` • `.NET 8` • `Java Spring` • `GraphQL` | Multi-runtime enterprise reference architecture uniting an **Apollo GraphQL Node/TS gateway** with **Python**, **.NET C#**, and **Java Spring Boot** domain services. |
-| **[`edi-synthetic-data-generator`](https://github.com/Gstar7CodeMan/edi-synthetic-data-generator)** | `Python` • `CLI` • `Zero-PHI` | Privacy-first synthetic Healthcare Payer enrollment & claims (X12 834/837) test-data generator enabling high-volume integration testing without PHI exposure. |
-| **[`CodeMerge`](https://github.com/Gstar7CodeMan/CodeMerge)** | `C#` • `.NET` | Structured rule-based merge engine & developer tooling built on the .NET platform. |
+| **[`buildwithgemini-ssgt-company-marketplace`](https://github.com/Gstar7CodeMan/buildwithgemini-ssgt-company-marketplace)** | `Python` • `Node.js` • `Gemini` • `Vertex AI ADK` • `Firestore` | Multimodal AI shopping advisor and agent built on Google ADK & Vertex AI with persistent Memory Bank, dynamic A2UI v0.8 card rendering, Firestore catalog tools, and generative media pipelines. |
 
 ---
 
-### Leadership & Modernization Track Record
+### Leadership & Modernization Journey
 
-- **Enterprise Healthcare Payer — Wellness Platform Modernization & TLM Program *(Senior Engineering Manager)***
-  - Progressed continuously across the program from **Data Migration Architect** → **Application Architect & Engineering Manager** → **Senior Engineering Manager** leading multi-region engineering teams across Canada, the U.S., and India.
-  - Architected microservices & UI modernization across Enrollment, Accounts, Points, and Benefits domains using **Node.js, TypeScript, Lit, Apollo GraphQL, Kafka, PostgreSQL, .NET, Java, and Python** on **Azure, AWS, PCF, and Kubernetes**.
-  - Championed **AI-Powered Technology Lifecycle Management (TLM)** — combining deterministic risk checks with auditable AI advisory to accelerate EOL remediation, CMDB/APM hygiene, and change intelligence.
-- **Enterprise Claims & Enrollment Data Migration Architecture**
-  - Designed end-to-end HIPAA 834/837/835 EDI and cross-database reconciliation engines spanning **SQL Server, Oracle, and IBM DB2**, cutting manual business-rule validation by **~60%** and shortening batch turnaround from **6–10 days to under 4 days**.
-- **Regional Health Plans & Healthcare Distribution Programs**
-  - Delivered multi-platform enrollment migration validation, reusable automation frameworks, and HIPAA X12 compliance verification across **Java, ASP.NET / C#, SQL, and Mainframe/WebSphere** ecosystems.
+- **Enterprise Healthcare Payer — Modernization & TLM Program *(Senior Engineering Manager)***
+  - Progressed across a strategic multi-year client engagement from **Data Migration Architect** → **Application Architect & Delivery Manager** → **Senior Engineering Manager**, owning client governance, financials, risk posture, and multi-region delivery.
+  - Guided platform modernization across Enrollment, Accounts, Points, and Benefits domains spanning **Node.js, TypeScript, Lit, Apollo GraphQL, Kafka, PostgreSQL, .NET, Java, and Python** on **Azure, AWS, PCF, and Kubernetes**.
+  - Led enterprise vulnerability remediation and **AI-Powered Technology Lifecycle Management (TLM)** initiatives in close partnership with client security, infrastructure, and architecture leadership.
+- **Healthcare Claims, Enrollment & Distribution Programs**
+  - Delivered large-scale HIPAA 834/837/835 EDI migration validation, cross-database reconciliation (**SQL Server, Oracle, IBM DB2**), and quality engineering leadership across **Java, .NET / C#, and Mainframe/WebSphere** landscapes.
 
 ---
 
@@ -144,5 +148,5 @@ Having progressed across large-scale enterprise programs from **individual contr
 ---
 
 <div align="center">
-  <sub><strong>Always building. Open to executive engineering leadership discussions, enterprise modernization advisory, and responsible AI tooling collaborations.</strong></sub>
+  <sub><strong>Leading with clarity, building with AI every day, and delivering trusted outcomes across technology and client partnerships.</strong></sub>
 </div>
