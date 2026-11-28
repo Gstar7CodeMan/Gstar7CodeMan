@@ -16,11 +16,11 @@
 
 I am a **Senior Engineering Manager**, **Polyglot Systems Architect**, and **avid AI tool-builder** with **14+ years** of experience modernizing mission-critical **Healthcare Payer** platforms.
 
-Having progressed on Fortune 50 engagements from **individual contributor and migration architect** to **Senior Engineering Manager**, I bridge **executive program leadership** with **daily, hands-on AI innovation**:
+Having progressed across large-scale enterprise programs from **individual contributor and migration architect** to **Senior Engineering Manager**, I bridge **executive program leadership** with **daily, hands-on AI innovation**:
 
-- **Global Engineering Leadership:** Leading a distributed organization of **70 professionals** (*13 direct and 57 indirect reports across Canada, the United States, and India*) across workforce lifecycle, multi-team P&L/forecasting, SOW/SLA governance, and executive steering forums.
+- **Global Engineering Leadership:** Leading globally distributed, multi-region engineering teams across **Canada, the United States, and India** — owning workforce strategy, multi-team P&L/forecasting, SOW/SLA governance, and executive steering forums.
 - **Daily AI Builder & Engineering Innovator:** Using **Anthropic Claude & Claude Code**, **Google Gemini / Vertex AI ADK**, **Amazon Bedrock AgentCore**, and **GitHub Copilot** every day to design practical developer tools, internal accelerators, and agentic engineering workflows that eliminate manual bottlenecks.
-- **Enterprise Modernization & TLM Governance:** Directing End-of-Life (EOL) remediation, vulnerability risk reduction, CMDB/APM compliance, and cloud-native modernization treated as a board-level enterprise risk program.
+- **Enterprise Modernization & TLM Governance:** Directing End-of-Life (EOL) remediation, vulnerability risk reduction, CMDB/APM compliance, and cloud-native modernization treated as an enterprise risk program.
 - **Responsible AI in Regulated Environments:** Designing human-in-the-loop, auditable Generative AI systems with deterministic guardrails, access control, and full auditability suitable for HIPAA-regulated enterprises.
 
 <div align="center">
@@ -35,10 +35,10 @@ Having progressed on Fortune 50 engagements from **individual contributor and mi
 
 | Focus Area | AI & Automation Implementation Pattern | Daily Stack & Guardrails |
 | :--- | :--- | :--- |
-| **Agentic Ops & TLM Enablement** | Built AI-assisted governance workflows for **Decommission Readiness Validation**, **ServiceNow CMDB / APM Ownership Compliance Analysis**, and **RITM / CHG Knowledge Intelligence**. | `Claude` • `Claude Code` • `TypeScript` • Human-in-the-loop sign-off & audit logs |
+| **Agentic Ops & TLM Enablement** | Built AI-assisted governance workflows for **Decommission Readiness Validation**, **ServiceNow CMDB / APM Ownership Compliance Analysis**, and **Change / Request Knowledge Intelligence**. | `Claude` • `Claude Code` • `TypeScript` • Human-in-the-loop sign-off & audit logs |
 | **Multimodal & Agentic Apps** | Architected end-to-end agentic experiences with persistent **Memory Bank**, dynamic **A2UI** structured card rendering, real-time catalog tools, and generative media pipelines. | `Google Gemini` • `Vertex AI ADK` • `Python` • `Node.js` • `Firestore` |
-| **AI-Augmented SDLC & Tooling** | Daily tool-building with **Claude Code**, **Claude Code Action**, **Bedrock AgentCore**, and **GitHub Copilot** — automating architecture reviews, test scaffolding, and migration validators. | `Claude Code Action` • `GitHub Actions` • `SCAMPER / Bluebolt Innovation` |
-| **Zero-PHI Data & Migration Accelerators** | Engineered **Claims & Enrollment Migration Engines** (~60% less manual validation; batch cycle cut from 6–10 days to <4 days) and **Synthetic Healthcare Data Generators** (250K+ records in hours). | `Python` • `.NET / C#` • `Java` • `SQL Server / Oracle / DB2` • `X12 EDI` |
+| **AI-Augmented SDLC & Tooling** | Daily tool-building with **Claude Code**, **Claude Code Action**, **Bedrock AgentCore**, and **GitHub Copilot** — automating architecture reviews, test scaffolding, and migration validators. | `Claude Code Action` • `GitHub Actions` • Structured Rapid Prototyping |
+| **Zero-PHI Data & Migration Accelerators** | Engineered **Claims & Enrollment Migration Engines** (~60% less manual validation; batch cycle cut from 6–10 days to <4 days) and **Synthetic Healthcare Data Generators** (250K+ records in hours, zero PHI). | `Python` • `.NET / C#` • `Java` • `SQL Server / Oracle / DB2` • `X12 EDI` |
 
 ---
 
@@ -122,13 +122,13 @@ Having progressed on Fortune 50 engagements from **individual contributor and mi
 
 ### Leadership & Modernization Track Record
 
-- **Fortune 50 U.S. Healthcare Payer — Wellness Modernization & TLM Program *(Senior Engineering Manager, 7+ Years)***
-  - Grew continuously on the same strategic account from **Data Migration Architect** → **Application Architect & Engineering Manager** → **Senior Engineering Manager** leading **70 distributed engineers** across Canada, the U.S., and India.
+- **Enterprise Healthcare Payer — Wellness Platform Modernization & TLM Program *(Senior Engineering Manager)***
+  - Progressed continuously across the program from **Data Migration Architect** → **Application Architect & Engineering Manager** → **Senior Engineering Manager** leading multi-region engineering teams across Canada, the U.S., and India.
   - Architected microservices & UI modernization across Enrollment, Accounts, Points, and Benefits domains using **Node.js, TypeScript, Lit, Apollo GraphQL, Kafka, PostgreSQL, .NET, Java, and Python** on **Azure, AWS, PCF, and Kubernetes**.
   - Championed **AI-Powered Technology Lifecycle Management (TLM)** — combining deterministic risk checks with auditable AI advisory to accelerate EOL remediation, CMDB/APM hygiene, and change intelligence.
 - **Enterprise Claims & Enrollment Data Migration Architecture**
   - Designed end-to-end HIPAA 834/837/835 EDI and cross-database reconciliation engines spanning **SQL Server, Oracle, and IBM DB2**, cutting manual business-rule validation by **~60%** and shortening batch turnaround from **6–10 days to under 4 days**.
-- **Major Blue Cross Blue Shield Plan & Healthcare Distribution Programs**
+- **Regional Health Plans & Healthcare Distribution Programs**
   - Delivered multi-platform enrollment migration validation, reusable automation frameworks, and HIPAA X12 compliance verification across **Java, ASP.NET / C#, SQL, and Mainframe/WebSphere** ecosystems.
 
 ---

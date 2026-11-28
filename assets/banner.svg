@@ -36,7 +36,7 @@
     <line x1="22" y1="44" x2="300" y2="44" stroke="#1E293B" stroke-width="1"/>
 
     <circle cx="30" cy="70" r="5" fill="#38BDF8"/>
-    <text x="46" y="74" fill="#E2E8F0" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="13" font-weight="600">70+ Global Engineers (CA • US • IN)</text>
+    <text x="46" y="74" fill="#E2E8F0" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="13" font-weight="600">Global Delivery (CA • US • IN)</text>
 
     <circle cx="30" cy="104" r="5" fill="#D97757"/>
     <text x="46" y="108" fill="#E2E8F0" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="13" font-weight="600">Daily Claude, Gemini ADK &amp; Bedrock</text>
@@ -45,7 +45,7 @@
     <text x="46" y="142" fill="#E2E8F0" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="13" font-weight="600">Enterprise Modernization &amp; TLM</text>
 
     <circle cx="30" cy="172" r="5" fill="#34D399"/>
-    <text x="46" y="176" fill="#E2E8F0" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="13" font-weight="600">Auditable AI &amp; HIPAA Governance</text>
+    <text x="46" y="176" fill="#E2E8F0" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="13" font-weight="600">Auditable AI &amp; Regulated Governance</text>
 
     <rect x="22" y="198" width="278" height="28" rx="6" fill="#1E293B"/>
     <text x="161" y="216" text-anchor="middle" fill="#38BDF8" font-family="Consolas, SFMono-Regular, monospace" font-size="11.5" font-weight="600">14+ Yrs • Anthropic CCA-F • SAFe RTE</text>
@@ -53,9 +53,9 @@
 
   <!-- Left Content -->
   <g transform="translate(56, 52)">
-    <rect x="0" y="0" width="356" height="28" rx="14" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <rect x="0" y="0" width="330" height="28" rx="14" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
     <circle cx="16" cy="14" r="4" fill="#34D399"/>
-    <text x="28" y="18" fill="#BAE6FD" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.5">HALIFAX, NS, CANADA  •  AI-FIRST INNOVATOR</text>
+    <text x="28" y="18" fill="#BAE6FD" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.5">CANADA  •  AI-FIRST ENGINEERING LEADER</text>
 
     <text x="0" y="78" fill="#F8FAFC" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">Ganesh Raja</text>
 
@@ -64,7 +64,7 @@
     <rect x="0" y="132" width="540" height="3.5" rx="2" fill="url(#accentLine)"/>
 
     <text x="0" y="164" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="14.5">Hands-on innovator building AI-powered developer tools, agentic workflows, and</text>
-    <text x="0" y="185" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="14.5">enterprise modernization accelerators daily — governed at Fortune 50 scale.</text>
+    <text x="0" y="185" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="14.5">enterprise modernization accelerators daily — governed at enterprise scale.</text>
 
     <!-- Tech Stack Pills -->
     <g transform="translate(0, 208)" font-family="Consolas, SFMono-Regular, monospace" font-size="12" font-weight="600">
