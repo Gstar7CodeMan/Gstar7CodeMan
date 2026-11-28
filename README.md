@@ -1,13 +1,13 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Gstar7CodeMan — Senior Engineering Manager | Client & Technology Leader & Daily AI Innovator" width="100%" />
+  <img src="./assets/banner.svg" alt="Gstar7 — Senior Engineering Manager | Client & Technology Leader & Daily AI Innovator" width="100%" />
 
   <br />
 
-  [![Role](https://img.shields.io/badge/Role-Senior%20Engineering%20Manager-0EA5E9?style=for-the-badge)](https://github.com/Gstar7CodeMan)
-  [![Leadership](https://img.shields.io/badge/Focus-Client%20%26%20Tech%20Leadership-6366F1?style=for-the-badge)](https://github.com/Gstar7CodeMan)
-  [![Anthropic](https://img.shields.io/badge/Anthropic-Claude%20Certified%20Architect%20(CCA--F)-D97757?style=for-the-badge)](https://github.com/Gstar7CodeMan)
-  [![OpenAI](https://img.shields.io/badge/OpenAI-ChatGPT%20Solutions%20Practitioner-10A37F?style=for-the-badge)](https://github.com/Gstar7CodeMan)
-  [![SAFe RTE](https://img.shields.io/badge/Scaled%20Agile-SAFe%20RTE%20%7C%20POPM-F59E0B?style=for-the-badge)](https://github.com/Gstar7CodeMan)
+  [![Role](https://img.shields.io/badge/Senior%20Engineering%20Manager-0EA5E9?style=flat-square)](https://github.com/Gstar7CodeMan)
+  [![Leadership](https://img.shields.io/badge/Client%20%26%20Tech%20Leadership-6366F1?style=flat-square)](https://github.com/Gstar7CodeMan)
+  [![Anthropic](https://img.shields.io/badge/Claude%20Certified%20Architect-D97757?style=flat-square&logo=anthropic&logoColor=white)](https://github.com/Gstar7CodeMan)
+  [![OpenAI](https://img.shields.io/badge/ChatGPT%20Solutions%20Practitioner-10A37F?style=flat-square&logo=openai&logoColor=white)](https://github.com/Gstar7CodeMan)
+  [![SAFe RTE](https://img.shields.io/badge/SAFe%20RTE%20%7C%20POPM-F59E0B?style=flat-square)](https://github.com/Gstar7CodeMan)
 </div>
 
 ---
@@ -38,13 +38,13 @@ Having worn every hat in the software delivery lifecycle — from individual con
 ```mermaid
 flowchart LR
     Explore["1. Explore Frontiers\nClaude • ChatGPT • Gemini • Temporal"] --> Prototype["2. Prototype Daily Tools\nLinux • Docker • Agents • Workflows"]
-    Prototype --> Govern["3. Wrap in Guardrails\nHuman Review • Zero-PHI • Audit Trails"]
+    Prototype --> Govern["3. Wrap in Guardrails\nHuman Review • Zero-PII • Audit Trails"]
     Govern --> Scale["4. Scale Across Teams\nPlaybooks • Coaching • Velocity"]
 ```
 
 - **Multi-Model & Workflow Daily Practitioner:** Hands-on experimentation across **Claude & Claude Code**, **ChatGPT / OpenAI**, **Google Gemini & Vertex AI ADK**, **Amazon Bedrock AgentCore**, and **GitHub Copilot** — paired with **Temporal** for durable, fault-tolerant workflow orchestration and **Docker on Linux** as my daily runtime environment.
 - **Governed Enterprise AI Enablement:** Championed AI-assisted **Technology Lifecycle Management (TLM)** workflows — decommission readiness validation, ServiceNow CMDB/APM ownership compliance analysis, and change/request intelligence — paired with mandatory human sign-off and full auditability.
-- **Applied Innovation Under Pressure:** Built reusable **Claims & Enrollment Migration** engines (cutting manual rule checks by **~60%** and batch turnaround from **6–10 days to <4 days**) and **Zero-PHI Synthetic Data** generators (**250K+ test records in hours**).
+- **Applied Innovation Under Pressure:** Built reusable **Enterprise Data & EDI Migration** engines (cutting manual rule checks by **~60%** and batch turnaround from **6–10 days to <4 days**) and **Zero-PII/PHI Synthetic Data** generators (**250K+ test records in hours**).
 
 ---
 
@@ -55,7 +55,7 @@ flowchart LR
 | **Client Relationship & Executive Engagement** | Executive steering forums, strategic roadmap alignment, high-pressure escalation resolution, account growth, and translating technical risk into business value. |
 | **Commercial, Financial & SOW Governance** | Budget planning, billing-rate governance, effort & cost modeling, invoicing & accrual oversight, profitability management, SOW boundaries, and SLA benchmarking. |
 | **Empathetic Global Delivery & Talent Growth** | Full talent lifecycle across distributed teams, coaching & mentorship, continuous learning culture, staffing mix optimization, and SAFe Agile Release Train execution. |
-| **Enterprise Risk, Modernization & AI Governance** | End-of-Life (EOL) & vulnerability remediation governance, HIPAA data privacy posture, audit readiness, and human-in-the-loop Responsible AI standards. |
+| **Enterprise Risk, Modernization & AI Governance** | End-of-Life (EOL) & vulnerability remediation governance, regulated data privacy posture, audit readiness, and human-in-the-loop Responsible AI standards. |
 
 ---
 
@@ -97,7 +97,7 @@ flowchart LR
       <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
       <img src="https://img.shields.io/badge/IBM%20DB2-052FAD?style=flat-square&logo=ibm&logoColor=white" alt="IBM DB2" />
       <img src="https://img.shields.io/badge/Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firestore" />
-      <img src="https://img.shields.io/badge/HIPAA%20X12%20EDI-0F766E?style=flat-square" alt="HIPAA X12 EDI 834/837/835" />
+      <img src="https://img.shields.io/badge/Enterprise%20EDI-0F766E?style=flat-square" alt="Enterprise EDI" />
     </td>
   </tr>
   <tr>
@@ -121,7 +121,7 @@ flowchart LR
       <img src="https://img.shields.io/badge/ServiceNow%20CMDB%20%2F%20APM-62D84E?style=flat-square&logo=servicenow&logoColor=black" alt="ServiceNow CMDB" />
       <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white" alt="SonarQube" />
       <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
-      <img src="https://img.shields.io/badge/OWASP%20%26%20HIPAA%20Security-0F172A?style=flat-square" alt="Security Governance" />
+      <img src="https://img.shields.io/badge/OWASP%20%26%20Regulated%20Security-0F172A?style=flat-square" alt="Security Governance" />
     </td>
   </tr>
 </table>
@@ -138,12 +138,12 @@ flowchart LR
 
 ### Leadership & Modernization Journey
 
-- **Enterprise Healthcare Payer — Modernization & TLM Program *(Senior Engineering Manager)***
+- **Regulated Enterprise — Modernization & TLM Program *(Senior Engineering Manager)***
   - Progressed across a strategic engagement from **Data Migration Architect** → **Application Architect & Delivery Manager** → **Senior Engineering Manager**, owning client partnerships, financials, risk posture, and distributed delivery.
-  - Guided platform modernization across Enrollment, Accounts, Points, and Benefits domains spanning **Node.js, TypeScript, Lit, Apollo GraphQL, PostgreSQL, .NET, Java, and Python** on **Azure, AWS, PCF, Kubernetes, Docker, and Linux**.
+  - Guided platform modernization across core enterprise domains spanning **Node.js, TypeScript, Lit, Apollo GraphQL, PostgreSQL, .NET, Java, and Python** on **Azure, AWS, PCF, Kubernetes, Docker, and Linux**.
   - Led enterprise vulnerability remediation and **AI-Powered Technology Lifecycle Management (TLM)** initiatives in close partnership with security, infrastructure, and architecture stakeholders.
-- **Healthcare Claims, Enrollment & Distribution Programs**
-  - Delivered large-scale HIPAA 834/837/835 EDI migration validation, cross-database reconciliation (**SQL Server, Oracle, IBM DB2**), and quality engineering leadership across **Java, .NET / C#, and Mainframe/WebSphere** landscapes.
+- **High-Volume Data, EDI & Platform Integration Programs**
+  - Delivered large-scale EDI migration validation, cross-database reconciliation (**SQL Server, Oracle, IBM DB2**), and quality engineering leadership across **Java, .NET / C#, and Mainframe/WebSphere** landscapes.
 
 ---
 
