@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Ganesh Raja — Senior Engineering Manager | Technology & Client Delivery Leader" width="100%" />
+  <img src="./assets/banner.svg" alt="Gstar7CodeMan — Senior Engineering Manager | Technology & Client Delivery Leader" width="100%" />
 
   <br />
 
@@ -14,11 +14,11 @@
 
 ### Executive Profile
 
-I am a **Senior Engineering Manager and Technology Leader** with **14+ years** of experience leading large-scale **Healthcare Payer** modernization, technology governance, and AI-enabled delivery programs.
+I am a **Senior Engineering Manager and Technology Leader** experienced in leading large-scale **Healthcare Payer** modernization, technology governance, and AI-enabled delivery programs.
 
 Having grown from **hands-on engineer and solution architect** into **senior engineering, program, and client-facing leadership**, I partner with business executives, product leaders, and distributed engineering teams to turn complex technology roadmaps into measurable business outcomes:
 
-- **Engineering & People Leadership:** Leading multi-region engineering organizations across **Canada, the United States, and India** — owning hiring, coaching, performance management, succession planning, and cross-team capacity alignment.
+- **Engineering & People Leadership:** Leading globally distributed, multi-region engineering organizations — owning hiring, coaching, performance management, succession planning, and cross-team capacity alignment.
 - **Client Relationship & Executive Governance:** Acting as a trusted senior partner in weekly, monthly, and executive steering forums — driving stakeholder alignment, escalation resolution, SOW/change-request scoping, SLA frameworks, and multi-team P&L/budget forecasting.
 - **Technology Strategy & Lifecycle Risk Governance:** Directing enterprise modernization, Technology Lifecycle Management (TLM), End-of-Life (EOL) remediation, vulnerability reduction, and audit readiness as a strategic business risk program.
 - **Daily AI Innovator & Hands-On Leader:** Staying close to emerging technology every day with **Anthropic Claude & Claude Code**, **Google Gemini / Vertex AI ADK**, **Amazon Bedrock AgentCore**, and **GitHub Copilot** — building practical tools, prototypes, and governed AI workflows that elevate team velocity.
@@ -35,7 +35,7 @@ Having grown from **hands-on engineer and solution architect** into **senior eng
 | :--- | :--- |
 | **Client & Executive Stakeholder Management** | Executive steering forums, roadmap & dependency alignment, escalation ownership, strategic account growth, and translating complex technical risk into business decisions. |
 | **Commercial, Financial & SOW Governance** | Budget planning, billing-rate governance, effort & cost modeling, invoicing & accrual oversight, profitability management, SOW boundaries, and SLA benchmarking. |
-| **Workforce & Multi-Region Delivery** | Full talent lifecycle across onshore/nearshore/offshore teams (CA, US, IN), staffing mix optimization, leadership mentoring, and SAFe Agile Release Train execution. |
+| **Workforce & Multi-Region Delivery** | Full talent lifecycle across onshore/nearshore/offshore teams, staffing mix optimization, leadership mentoring, and SAFe Agile Release Train execution. |
 | **Enterprise Risk, Security & Responsible AI** | Compliance & audit readiness, HIPAA data privacy posture, vulnerability remediation prioritization, and human-in-the-loop AI governance frameworks. |
 
 ---
@@ -129,7 +129,7 @@ Having grown from **hands-on engineer and solution architect** into **senior eng
 ### Leadership & Modernization Journey
 
 - **Enterprise Healthcare Payer — Modernization & TLM Program *(Senior Engineering Manager)***
-  - Progressed across a strategic multi-year client engagement from **Data Migration Architect** → **Application Architect & Delivery Manager** → **Senior Engineering Manager**, owning client governance, financials, risk posture, and multi-region delivery.
+  - Progressed across a strategic modernization engagement from **Data Migration Architect** → **Application Architect & Delivery Manager** → **Senior Engineering Manager**, owning client governance, financials, risk posture, and distributed delivery.
   - Guided platform modernization across Enrollment, Accounts, Points, and Benefits domains spanning **Node.js, TypeScript, Lit, Apollo GraphQL, Kafka, PostgreSQL, .NET, Java, and Python** on **Azure, AWS, PCF, and Kubernetes**.
   - Led enterprise vulnerability remediation and **AI-Powered Technology Lifecycle Management (TLM)** initiatives in close partnership with client security, infrastructure, and architecture leadership.
 - **Healthcare Claims, Enrollment & Distribution Programs**
@@ -141,9 +141,9 @@ Having grown from **hands-on engineer and solution architect** into **senior eng
 
 | Domain | Certifications |
 | :--- | :--- |
-| **AI & Cloud Architecture** | **Claude Certified Architect – Foundations (CCA-F)** *(Anthropic, 2026)* • **Claude Code Action & Claude 101** *(Anthropic, 2026)* • **Apollo Graph Developer – Associate** *(Apollo GraphQL, 2025)* • **Oracle Certified Foundation Associate** *(Oracle, 2024)* |
-| **Enterprise Agile & Delivery Leadership** | **SAFe Certified Release Train Engineer (RTE)** *(Scaled Agile, 2023)* • **SAFe 5 Product Owner / Product Manager (POPM)** • **SAFe DevOps Practitioner** • **Leading SAFe (SA)** |
-| **Quality, Performance & Intelligent Automation** | **NeoLoad Expert** *(Tricentis, 2023)* • **BlazeMeter Certified JMeter Professional** • **4x Ayehu Certified IT Automation (Developer, Professional, Analyst, Engineer)** • **Automation Anywhere Certified Advanced RPA Professional** |
+| **AI & Cloud Architecture** | **Claude Certified Architect – Foundations (CCA-F)** *(Anthropic)* • **Claude Code Action & Claude 101** *(Anthropic)* • **Apollo Graph Developer – Associate** *(Apollo GraphQL)* • **Oracle Certified Foundation Associate** *(Oracle)* |
+| **Enterprise Agile & Delivery Leadership** | **SAFe Certified Release Train Engineer (RTE)** *(Scaled Agile)* • **SAFe 5 Product Owner / Product Manager (POPM)** • **SAFe DevOps Practitioner** • **Leading SAFe (SA)** |
+| **Quality, Performance & Intelligent Automation** | **NeoLoad Expert** *(Tricentis)* • **BlazeMeter Certified JMeter Professional** • **4x Ayehu Certified IT Automation (Developer, Professional, Analyst, Engineer)** • **Automation Anywhere Certified Advanced RPA Professional** |
 
 ---
 
