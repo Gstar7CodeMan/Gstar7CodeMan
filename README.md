@@ -23,7 +23,7 @@ Having worn every hat in the software delivery lifecycle — from individual con
 - **Strategic Client Partnerships:** Turning traditional vendor-client dynamics into deep, trusted collaborations — stepping in during critical, high-pressure moments to untangle ambiguity and deliver calm, decisive outcomes.
 - **Engineering, Commercial & Delivery Leadership:** Leading globally distributed engineering organizations across multi-team portfolios, P&L/budget forecasting, SOW/change-request governance, SLA frameworks, and succession planning.
 - **Culture of Curiosity & Continuous Learning:** Championing an experimental, fearless engineering culture where teams continuously challenge orthodoxies, prototype fast, and adopt modern AI and cloud practices responsibly.
-- **Daily AI Builder:** Keeping my technical instincts sharp every day with **Anthropic Claude & Claude Code**, **OpenAI / ChatGPT**, **Google Gemini / Vertex AI ADK**, and **Amazon Bedrock AgentCore** — turning curiosity into practical tools and accelerators.
+- **Daily Hands-On Builder:** Living inside **Linux & Docker** day-to-day alongside **Temporal** durable workflows, **Anthropic Claude & Claude Code**, **OpenAI / ChatGPT**, **Google Gemini / Vertex AI ADK**, and **Amazon Bedrock AgentCore** — turning curiosity into practical tools and accelerators.
 
 <div align="center">
   <img src="./assets/impact-cards.svg" alt="Curiosity, Innovation, Client & Engineering Leadership Impact" width="100%" />
@@ -37,12 +37,12 @@ Having worn every hat in the software delivery lifecycle — from individual con
 
 ```mermaid
 flowchart LR
-    Explore["1. Explore Frontiers\nClaude • ChatGPT • Gemini • Bedrock"] --> Prototype["2. Prototype Daily Tools\nAccelerators • Agents • Validators"]
+    Explore["1. Explore Frontiers\nClaude • ChatGPT • Gemini • Temporal"] --> Prototype["2. Prototype Daily Tools\nLinux • Docker • Agents • Workflows"]
     Prototype --> Govern["3. Wrap in Guardrails\nHuman Review • Zero-PHI • Audit Trails"]
     Govern --> Scale["4. Scale Across Teams\nPlaybooks • Coaching • Velocity"]
 ```
 
-- **Multi-Model Daily Practitioner:** Hands-on experimentation across **Claude & Claude Code**, **ChatGPT / OpenAI**, **Google Gemini & Vertex AI ADK**, **Amazon Bedrock AgentCore**, and **GitHub Copilot** — continuously testing agentic patterns, prompt architectures, and SDLC automation.
+- **Multi-Model & Workflow Daily Practitioner:** Hands-on experimentation across **Claude & Claude Code**, **ChatGPT / OpenAI**, **Google Gemini & Vertex AI ADK**, **Amazon Bedrock AgentCore**, and **GitHub Copilot** — paired with **Temporal** for durable, fault-tolerant workflow orchestration and **Docker on Linux** as my daily runtime environment.
 - **Governed Enterprise AI Enablement:** Championed AI-assisted **Technology Lifecycle Management (TLM)** workflows — decommission readiness validation, ServiceNow CMDB/APM ownership compliance analysis, and change/request intelligence — paired with mandatory human sign-off and full auditability.
 - **Applied Innovation Under Pressure:** Built reusable **Claims & Enrollment Migration** engines (cutting manual rule checks by **~60%** and batch turnaround from **6–10 days to <4 days**) and **Zero-PHI Synthetic Data** generators (**250K+ test records in hours**).
 
@@ -61,7 +61,7 @@ flowchart LR
 
 ### Technology & AI Ecosystem
 
-*Breadth across modern and legacy stacks enabling credible leadership across executive rooms, architecture reviews, and hands-on prototypes:*
+*Breadth across modern and legacy stacks enabling credible leadership across executive rooms, architecture reviews, and daily hands-on builds:*
 
 <table>
   <tr>
@@ -88,10 +88,10 @@ flowchart LR
     </td>
   </tr>
   <tr>
-    <td><strong>APIs, Eventing &amp; Data</strong></td>
+    <td><strong>Workflow, APIs &amp; Data</strong></td>
     <td>
+      <img src="https://img.shields.io/badge/Temporal-141414?style=flat-square&logo=temporal&logoColor=white" alt="Temporal" />
       <img src="https://img.shields.io/badge/Apollo%20GraphQL-311C87?style=flat-square&logo=apollographql&logoColor=white" alt="Apollo GraphQL" />
-      <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka" />
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
       <img src="https://img.shields.io/badge/Oracle%20DB-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle" />
       <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
@@ -101,13 +101,14 @@ flowchart LR
     </td>
   </tr>
   <tr>
-    <td><strong>Cloud, DevOps &amp; SRE</strong></td>
+    <td><strong>Daily OS, Containers &amp; Cloud</strong></td>
     <td>
+      <img src="https://img.shields.io/badge/Linux%20(Daily)-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+      <img src="https://img.shields.io/badge/Docker%20(Daily)-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
       <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" />
       <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
       <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="GCP" />
-      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
       <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white" alt="Azure DevOps" />
       <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
     </td>
@@ -139,7 +140,7 @@ flowchart LR
 
 - **Enterprise Healthcare Payer — Modernization & TLM Program *(Senior Engineering Manager)***
   - Progressed across a strategic engagement from **Data Migration Architect** → **Application Architect & Delivery Manager** → **Senior Engineering Manager**, owning client partnerships, financials, risk posture, and distributed delivery.
-  - Guided platform modernization across Enrollment, Accounts, Points, and Benefits domains spanning **Node.js, TypeScript, Lit, Apollo GraphQL, Kafka, PostgreSQL, .NET, Java, and Python** on **Azure, AWS, PCF, and Kubernetes**.
+  - Guided platform modernization across Enrollment, Accounts, Points, and Benefits domains spanning **Node.js, TypeScript, Lit, Apollo GraphQL, PostgreSQL, .NET, Java, and Python** on **Azure, AWS, PCF, Kubernetes, Docker, and Linux**.
   - Led enterprise vulnerability remediation and **AI-Powered Technology Lifecycle Management (TLM)** initiatives in close partnership with security, infrastructure, and architecture stakeholders.
 - **Healthcare Claims, Enrollment & Distribution Programs**
   - Delivered large-scale HIPAA 834/837/835 EDI migration validation, cross-database reconciliation (**SQL Server, Oracle, IBM DB2**), and quality engineering leadership across **Java, .NET / C#, and Mainframe/WebSphere** landscapes.
