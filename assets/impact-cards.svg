@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 165" width="100%" height="auto" role="img" aria-label="Executive Delivery &amp; Architecture Impact Metrics">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#090E1A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1 -->
+  <g transform="translate(0, 6)">
+    <rect width="286" height="152" rx="12" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
+    <rect x="20" y="20" width="42" height="4" rx="2" fill="#38BDF8"/>
+    <text x="20" y="64" fill="#F8FAFC" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="32" font-weight="800">70+ Engineers</text>
+    <text x="20" y="92" fill="#94A3B8" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="13" font-weight="600">GLOBAL ORG LEADERSHIP</text>
+    <text x="20" y="116" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12.5">13 direct &amp; 57 indirect across</text>
+    <text x="20" y="134" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12.5">Canada, United States &amp; India</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(304, 6)">
+    <rect width="286" height="152" rx="12" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
+    <rect x="20" y="20" width="42" height="4" rx="2" fill="#818CF8"/>
+    <text x="20" y="64" fill="#F8FAFC" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="32" font-weight="800">~60% Faster</text>
+    <text x="20" y="92" fill="#94A3B8" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="13" font-weight="600">CLAIMS &amp; EDI MIGRATION</text>
+    <text x="20" y="116" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12.5">Automated rule validation; cut</text>
+    <text x="20" y="134" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12.5">batch cycles from 6–10d to &lt;4d</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(608, 6)">
+    <rect width="286" height="152" rx="12" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
+    <rect x="20" y="20" width="42" height="4" rx="2" fill="#34D399"/>
+    <text x="20" y="64" fill="#F8FAFC" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="32" font-weight="800">250K+ Records</text>
+    <text x="20" y="92" fill="#94A3B8" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="13" font-weight="600">ZERO-PHI SYNTHETIC DATA</text>
+    <text x="20" y="116" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12.5">Generated realistic Healthcare</text>
+    <text x="20" y="134" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12.5">test datasets in hours, 0 PHI risk</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(912, 6)">
+    <rect width="288" height="152" rx="12" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
+    <rect x="20" y="20" width="42" height="4" rx="2" fill="#F59E0B"/>
+    <text x="20" y="64" fill="#F8FAFC" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="32" font-weight="800">AI + TLM</text>
+    <text x="20" y="92" fill="#94A3B8" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="13" font-weight="600">GOVERNED MODERNIZATION</text>
+    <text x="20" y="116" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12.5">EOL risk remediation, CMDB/APM</text>
+    <text x="20" y="134" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12.5">compliance &amp; auditable GenAI</text>
+  </g>
+</svg>
