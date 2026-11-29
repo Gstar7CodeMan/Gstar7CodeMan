@@ -1,39 +1,39 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="G-Northstar — Senior Engineering Manager | Client & Technology Leader & Daily AI Innovator" width="100%" />
+  <img src="./assets/banner.png" alt="G-Northstar — Turning Complexity Into Clarity | Building AI-Ready Organizations" width="100%" />
 
   <br />
 
-  [![Role](https://img.shields.io/badge/Senior%20Engineering%20Manager-0284C7?style=flat-square)](https://github.com/Gstar7CodeMan)
-  [![Leadership](https://img.shields.io/badge/Client%20%26%20Tech%20Leadership-0F172A?style=flat-square)](https://github.com/Gstar7CodeMan)
+  [![Executive Focus](https://img.shields.io/badge/Engineering%20%26%20Client%20Transformation-0284C7?style=flat-square)](https://github.com/Gstar7CodeMan)
+  [![Strategy](https://img.shields.io/badge/Enterprise%20Modernization%20%26%20TLM-0F172A?style=flat-square)](https://github.com/Gstar7CodeMan)
   [![Anthropic](https://img.shields.io/badge/Claude%20Certified%20Architect-00C853?style=flat-square&logo=anthropic&logoColor=white)](https://github.com/Gstar7CodeMan)
   [![OpenAI](https://img.shields.io/badge/ChatGPT%20Solutions%20Practitioner-0EA5E9?style=flat-square&logo=openai&logoColor=white)](https://github.com/Gstar7CodeMan)
-  [![SAFe RTE](https://img.shields.io/badge/SAFe%20RTE%20%7C%20POPM-10B981?style=flat-square)](https://github.com/Gstar7CodeMan)
+  [![SAFe RTE](https://img.shields.io/badge/SAFe%20RTE%20%7C%20AWS%20Cloud%20Architecting-10B981?style=flat-square)](https://github.com/Gstar7CodeMan)
 </div>
 
 ---
 
-### Executive Profile & Philosophy
+### Executive Thesis
 
-> *"The most advanced technology architecture in the world doesn't matter unless it solves a real business problem."*
+> *"The most advanced technology architecture in the world only matters when it solves a real business problem — turning ambiguity into durable business value, resilient platforms, and high-trust client partnerships."*
 
-I am a **Senior Engineering Manager, Engagement & Technology Leader, and relentless AI innovator** operating at the intersection of **complex enterprise delivery, strategic client partnerships, and hands-on experimentation**.
+I am an **Engineering, Technology & Client Transformation Leader** operating at the intersection of **enterprise strategy, commercial governance, global delivery, and applied AI innovation**.
 
-Having worn every hat in the software delivery lifecycle — from individual contributor and migration architect to senior engineering and client-facing leadership — I bring **empathetic, tactical clarity** to high-stakes modernization programs:
+Having progressed through every layer of the software delivery lifecycle — from individual contributor and migration architect to senior organizational and client-facing leadership — I help enterprises modernize mission-critical estates while building **high-trust, AI-ready engineering organizations**:
 
-- **Strategic Client Partnerships:** Turning traditional vendor-client dynamics into deep, trusted collaborations — stepping in during critical, high-pressure moments to untangle ambiguity and deliver calm, decisive outcomes.
-- **Engineering, Commercial & Delivery Leadership:** Leading globally distributed engineering organizations across multi-team portfolios, P&L/budget forecasting, SOW/change-request governance, SLA frameworks, and succession planning.
-- **Culture of Curiosity & Continuous Learning:** Championing an experimental, fearless engineering culture where teams continuously challenge orthodoxies, prototype fast, and adopt modern AI and cloud practices responsibly.
-- **Daily Hands-On Builder:** Living inside **Linux & Docker** day-to-day alongside **Temporal** durable workflows, **Anthropic Claude & Claude Code**, **OpenAI / ChatGPT**, **Google Gemini / Vertex AI ADK**, and **Amazon Bedrock AgentCore** — turning curiosity into practical tools and accelerators.
+- **Engineering Strategy & Portfolio Modernization:** Transforming legacy application portfolios into resilient cloud-native ecosystems, treating **Technology Lifecycle Management (TLM)**, End-of-Life (EOL) remediation, and vulnerability posture as board-level risk reduction.
+- **Strategic Client Partnerships & Commercial Stewardship:** Turning traditional vendor-client dynamics into executive alliances — owning steering forums, SOW/change-request governance, SLA benchmarks, multi-team P&L forecasting, and calm escalation recovery under pressure.
+- **High-Trust Global Organization Leadership:** Leading distributed multi-region engineering teams through clear accountability, leadership coaching, succession planning, and a fearless continuous-learning culture.
+- **Hands-On Curiosity at Executive Altitude:** Prototyping daily in **Linux & Docker** alongside **Temporal**, **Anthropic Claude & Claude Code**, **OpenAI / ChatGPT**, **Google Gemini / Vertex AI ADK**, and **Amazon Bedrock AgentCore** — ensuring strategy is always grounded in working reality.
 
 <div align="center">
-  <img src="./assets/impact-cards.svg" alt="Curiosity, Innovation, Client & Engineering Leadership Impact" width="100%" />
+  <img src="./assets/impact-cards.svg" alt="Executive Technology, Client & AI Transformation Impact" width="100%" />
 </div>
 
 ---
 
-### Curiosity, Innovation & Daily AI Lab
+### Building AI-Ready Organizations (Curiosity → Governance → Scale)
 
-*Curiosity is my operating system — the fastest way to separate AI hype from enterprise value is to build with it every day.*
+*Executive sponsorship works best when paired with hands-on experimentation — separating AI hype from enterprise value by building and governing real workflows:*
 
 
 
@@ -43,20 +43,20 @@ Having worn every hat in the software delivery lifecycle — from individual con
 
 ---
 
-### Leadership Pillars & Capabilities
+### Executive Leadership Capabilities
 
-| Leadership Pillar | Scope & Accountability |
+| Strategic Domain | Accountability & Impact |
 | :--- | :--- |
-| **Client Relationship & Executive Engagement** | Executive steering forums, strategic roadmap alignment, high-pressure escalation resolution, account growth, and translating technical risk into business value. |
-| **Commercial, Financial & SOW Governance** | Budget planning, billing-rate governance, effort & cost modeling, invoicing & accrual oversight, profitability management, SOW boundaries, and SLA benchmarking. |
-| **Empathetic Global Delivery & Talent Growth** | Full talent lifecycle across distributed teams, coaching & mentorship, continuous learning culture, staffing mix optimization, and SAFe Agile Release Train execution. |
-| **Enterprise Risk, Modernization & AI Governance** | End-of-Life (EOL) & vulnerability remediation governance, regulated data privacy posture, audit readiness, and human-in-the-loop Responsible AI standards. |
+| **Client Relationships & Account Growth** | Executive steering committees, business-technology alignment, strategic roadmap advisory, high-stakes escalation recovery, and long-term partnership expansion. |
+| **Commercial, P&L & SOW Governance** | Portfolio budgeting, billing-rate and margin governance, effort/cost modeling, invoicing & accrual oversight, SOW scope boundaries, and SLA frameworks. |
+| **Global Organization & Talent Architecture** | Cross-geography workforce strategy, hiring authorization, leadership mentoring, succession planning, and SAFe Agile Release Train orchestration. |
+| **Enterprise Risk, Compliance & Responsible AI** | Audit readiness, regulated privacy posture, EOL/vulnerability risk elimination, and human-in-the-loop AI governance standards. |
 
 ---
 
-### Technology & AI Ecosystem
+### Technology & Architecture Ecosystem
 
-*Breadth across modern and legacy stacks enabling credible leadership across executive rooms, architecture reviews, and daily hands-on builds:*
+*Technical breadth across modern and legacy enterprise stacks enabling credible leadership from executive steering rooms to architecture and build reviews:*
 
 <table>
   <tr>
@@ -83,7 +83,7 @@ Having worn every hat in the software delivery lifecycle — from individual con
     </td>
   </tr>
   <tr>
-    <td><strong>Workflow, APIs &amp; Data</strong></td>
+    <td><strong>Orchestration, APIs &amp; Data</strong></td>
     <td>
       <img src="https://img.shields.io/badge/Temporal-141414?style=flat-square&logo=temporal&logoColor=white" alt="Temporal" />
       <img src="https://img.shields.io/badge/Apollo%20GraphQL-311C87?style=flat-square&logo=apollographql&logoColor=white" alt="Apollo GraphQL" />
@@ -96,7 +96,7 @@ Having worn every hat in the software delivery lifecycle — from individual con
     </td>
   </tr>
   <tr>
-    <td><strong>Daily OS, Containers &amp; Cloud</strong></td>
+    <td><strong>OS, Containers &amp; Cloud</strong></td>
     <td>
       <img src="https://img.shields.io/badge/Linux%20(Daily)-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
       <img src="https://img.shields.io/badge/Docker%20(Daily)-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
@@ -131,12 +131,12 @@ Having worn every hat in the software delivery lifecycle — from individual con
 
 ---
 
-### Leadership & Modernization Journey
+### Transformation & Executive Track Record
 
-- **Regulated Enterprise — Modernization & TLM Program *(Senior Engineering Manager)***
-  - Progressed across a strategic engagement from **Data Migration Architect** → **Application Architect & Delivery Manager** → **Senior Engineering Manager**, owning client partnerships, financials, risk posture, and distributed delivery.
-  - Guided platform modernization across core enterprise domains spanning **Node.js, TypeScript, Lit, Apollo GraphQL, PostgreSQL, .NET, Java, and Python** on **Azure, AWS, PCF, Kubernetes, Docker, and Linux**.
-  - Led enterprise vulnerability remediation and **AI-Powered Technology Lifecycle Management (TLM)** initiatives in close partnership with security, infrastructure, and architecture stakeholders.
+- **Regulated Enterprise — Modernization & TLM Program *(Senior Engineering & Engagement Leadership)***
+  - Progressed from **Data Migration Architect** → **Application Architect & Delivery Manager** → **Senior Engineering & Client Delivery Leader**, owning executive stakeholder relationships, portfolio financials, risk posture, and multi-region execution.
+  - Directed modernization across core enterprise domains spanning **Node.js, TypeScript, Lit, Apollo GraphQL, PostgreSQL, .NET, Java, and Python** on **Azure, AWS, PCF, Kubernetes, Docker, and Linux**.
+  - Led enterprise vulnerability remediation and **AI-Powered Technology Lifecycle Management (TLM)** programs alongside executive security, infrastructure, and architecture leaders.
 - **High-Volume Data, EDI & Platform Integration Programs**
   - Delivered large-scale EDI migration validation, cross-database reconciliation (**SQL Server, Oracle, IBM DB2**), and quality engineering leadership across **Java, .NET / C#, and Mainframe/WebSphere** landscapes.
 
@@ -154,5 +154,5 @@ Having worn every hat in the software delivery lifecycle — from individual con
 ---
 
 <div align="center">
-  <sub><strong>Always curious. Always building. Turning complex challenges into scalable value and human-centered partnerships.</strong></sub>
+  <sub><strong>Turning complexity into clarity — building AI-ready organizations, resilient platforms, and high-trust partnerships.</strong></sub>
 </div>
